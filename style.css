@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Imperial+Script&family=Quintessential&display=swap');
+
+body {
+    font-family: "Imperial Script", cursive;
+}
+
+.navbar {
+    background-color: rgb(108, 90, 189);
+}
+
+#cabecalho .nav .nav-link.active {
+    background-color: rgb(243, 221, 191);
+    color:rgb(108, 90, 189);
+}
+
+#cabecalho .nav .nav-link,
+.navbar-brand,
+.navbar-brand:hover,
+.nav-estranhezas .nav-link.nav-link.active:hover {
+    color: rgb(243, 221, 191);
+    font-family: "Quintessential", serif;
+}
+
+.navbar-toggler {
+    background-color: rgb(243, 221, 191);
+}
+
+.carousel img {
+    height: 800px;
+    object-fit: cover;
+}
+
+.section-title, h2,
+.nav-estranhezas .nav-link.nav-link {
+    font-family: "Quintessential", serif;
+}
+
+#ford-pines,
+#estranhezas,
+#fale-conosco {
+    background-color: rgb(243, 221, 191);
+}
+
+#locais {
+    background-color: rgb(211, 182, 248);
+}
+
+#locais img {
+    width: 20px;
+}
+
+.text-colored {
+    color:rgb(108, 90, 189);
+}
+
+.nav-estranhezas .nav-link.nav-link.active,
+#fale-conosco button  {
+    background-color: rgb(108, 90, 189);
+    color: rgb(243, 221, 191);
+}
+
+.nav-estranhezas .nav-link.nav-link:hover {
+    color: rgb(108, 90, 189);
+}
+
+.social-links li {
+    list-style: none;
+    display: inline;
+}
+
+.social-links li a {
+    text-decoration: none;
+}
+
+@media (max-width: 767px) {
+    .carousel-item img {
+        height: 280px;
+    }
+}
+
+
+.form-control {
+    background-color: rgb(243, 221, 191);
+    border: 1px solid rgb(108, 90, 189);
+}
+
+form textarea {
+    resize: none;
+}
